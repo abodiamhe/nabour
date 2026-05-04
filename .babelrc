@@ -1,0 +1,20 @@
+{
+  "presets": [
+    [
+      "@babel/preset-env", // Preset to transpile modern JS (ES6+) into older JS
+      {
+        "targets": {
+          "node": "current" // Only transpile what current Node.js version doesn't support
+        }
+      }
+    ],
+    "@babel/preset-react" // Preset to transpile React JSX into JS (React.createElement)
+  ]
+  // "plugins": [
+  //   // Old way (deprecated):
+  //   // "react-hot-loader/babel"
+
+  //   // ✅ Modern way: React Fast Refresh
+  //   "react-refresh/babel" // Enables hot reloading for React components in dev
+  // ]
+}
